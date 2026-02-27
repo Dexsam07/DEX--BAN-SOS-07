@@ -83,8 +83,8 @@ pkg install python
 pkg install git
 pip install colorama 
 pip install python-dotenv
-git clone https://github.com/Dexsam07/DEX--BAN-SOS-07.git
-cd DEX--BAN-SOS-07
+git clone https://github.com/Dexsam07/DEX-BAN-SOS-07.git
+cd DEX-BAN-SOS-07
 python ban.py
 ```
 
